@@ -1,12 +1,6 @@
 @import "tailwindcss";
 
 @layer base {
-  :root {
-    --font-display: 'Chakra Petch', sans-serif;
-    --font-sans: 'Plus Jakarta Sans', system-ui, sans-serif;
-    --font-mono: 'JetBrains Mono', monospace;
-  }
-
   html,
   body {
     width: 100%;

@@ -145,7 +145,7 @@ export function LeaderboardModal({
                         </td>
                         <td className="py-3 px-3 font-medium">
                           <div className="flex items-center gap-2">
-                            <span className="truncate max-w-[140px] sm:max-w-[220px]">
+                            <span className="truncate max-w-35 sm:max-w-55">
                               {entry.playerName}
                             </span>
                             {isSelf && (

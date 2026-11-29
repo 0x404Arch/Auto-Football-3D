@@ -117,7 +117,7 @@ export function MatchHud({
       <div className="fixed inset-x-0 top-0 z-20 pointer-events-none px-3 pt-2.5 sm:px-5 sm:pt-3 flex flex-col items-center gap-1.5">
         <div className="w-full flex items-start justify-between gap-2">
           {/* Left: Room Code indicator (if in private room) */}
-          <div className="hidden md:flex items-center gap-2 pointer-events-auto min-w-[120px]">
+          <div className="hidden md:flex items-center gap-2 pointer-events-auto min-w-30">
             {roomCode && (
               <div className="px-3 py-1.5 rounded-lg bg-slate-950/90 border border-slate-700/80 text-xs text-slate-300">
                 Room{" "}
@@ -136,7 +136,7 @@ export function MatchHud({
                 className="w-2 h-5 rounded-sm bg-sky-500 shrink-0"
                 aria-hidden="true"
               />
-              <span className="text-xs sm:text-sm font-semibold text-slate-100 truncate max-w-[74px] sm:max-w-[130px]">
+              <span className="text-xs sm:text-sm font-semibold text-slate-100 truncate max-w-18.5 sm:max-w-32.5">
                 {hud.homeName}
               </span>
               <span className="font-display text-xl sm:text-2xl font-bold text-white tabular-nums pl-1">
@@ -145,7 +145,7 @@ export function MatchHud({
             </div>
 
             {/* Match Clock / Rule */}
-            <div className="flex flex-col items-center justify-center px-3 sm:px-4 py-1 bg-slate-900/95 min-w-[78px] sm:min-w-[100px]">
+            <div className="flex flex-col items-center justify-center px-3 sm:px-4 py-1 bg-slate-900/95 min-w-19.5 sm:min-w-25">
               {hud.isOvertime ? (
                 <span className="font-display text-xs sm:text-sm font-bold text-amber-400 tracking-wide whitespace-nowrap">
                   GOLDEN GOAL
@@ -169,7 +169,7 @@ export function MatchHud({
               <span className="font-display text-xl sm:text-2xl font-bold text-white tabular-nums pr-1">
                 {hud.awayScore}
               </span>
-              <span className="text-xs sm:text-sm font-semibold text-slate-100 truncate max-w-[74px] sm:max-w-[130px]">
+              <span className="text-xs sm:text-sm font-semibold text-slate-100 truncate max-w-18.5 sm:max-w-32.5">
                 {hud.awayName}
               </span>
               <span
@@ -261,7 +261,7 @@ export function MatchHud({
               className="w-3.5 h-3.5 shrink-0 opacity-80"
               aria-hidden="true"
             />
-            <span className="truncate max-w-[82vw] sm:max-w-[520px]">
+            <span className="truncate max-w-[82vw] sm:max-w-130">
               {commentary.text}
             </span>
           </div>
