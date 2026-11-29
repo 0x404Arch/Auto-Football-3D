@@ -1,0 +1,6 @@
+{
+  "name": "AutoFootball 3D",
+  "description": "Real-time 3D multiplayer stadium football game with Three.js, React Three Fiber physics, dynamic weather, AI opponents, and global leaderboards.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
