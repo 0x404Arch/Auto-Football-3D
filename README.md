@@ -2,6 +2,8 @@
 
 A real-time, physics-driven 3D football game built with Next.js, React Three Fiber, and Three.js. Play against a local AI opponent, join random matchmaking, or host and join private rooms.
 
+![Demo](public/assets/Demo.png)
+
 ## Features
 
 - Physics-based player movement, stamina, sprinting, ball collisions, goals, and wall rebounds
